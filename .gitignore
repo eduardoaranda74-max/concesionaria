@@ -1,0 +1,25 @@
+# Dependencies
+vendor/
+node_modules/
+
+# Environment and config files
+.env
+.env.local
+config.local.php
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+error_log
+
+# Upload folders (si existieran)
+uploads/temp/
